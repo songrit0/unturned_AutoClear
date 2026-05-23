@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  AutoCleanup plugin metadata (human-readable manifest).
+  RocketMod loads the compiled AutoCleanup.dll; it auto-generates the real
+  config file AutoCleanup.configuration.xml from AutoCleanupConfiguration.cs.
+-->
+<Plugin name="AutoCleanup">
+  <Version>1.0.0</Version>
+  <Author>imaximum.tech</Author>
+  <Description>Timed cleanup of player- and zombie-dropped items. Never deletes naturally map-spawned loot.</Description>
+  <Target>
+    <Unturned>3.x</Unturned>
+    <RocketMod>4.9.3.18</RocketMod>
+  </Target>
+  <Commands>
+    <Command name="autocleanup" aliases="acleanup" permission="autocleanup.run">Run a cleanup pass now</Command>
+  </Commands>
+</Plugin>
